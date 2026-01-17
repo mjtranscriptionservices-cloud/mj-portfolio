@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive Project Showcase - M.J Transcription Services Limited</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>M.J Transcription Services Limited</h1>
+    <p>Interactive Project Showcase</p>
+</header>
+
+<div class="container">
+    <div class="filters">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="corporate">Corporate</button>
+        <button class="filter-btn" data-category="legal">Legal</button>
+        <button class="filter-btn" data-category="academic">Academic</button>
+    </div>
+
+    <div class="projects">
+        <div class="project-card" data-category="corporate" onclick="openLightbox(this)">
+            <img src="images/project1.jpg" alt="Corporate Project 1">
+            <div class="project-content">
+                <h2>Corporate Project 1</h2>
+                <p>Delivered 200+ hours of transcription for a corporate client with high accuracy.</p>
+                <div class="project-actions">
+                    <a href="#">View Details <i class="fas fa-arrow-right"></i></a>
+                    <a href="#">Visit Project</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card" data-category="legal" onclick="openLightbox(this)">
+            <img src="images/project2.jpg" alt="Legal Project 1">
+            <div class="project-content">
+                <h2>Legal Project 1</h2>
+                <p>Implemented legal transcription workflow reducing errors by 30% while maintaining confidentiality.</p>
+                <div class="project-actions">
+                    <a href="#">View Details <i class="fas fa-arrow-right"></i></a>
+                    <a href="#">Visit Project</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card" data-category="academic" onclick="openLightbox(this)">
+            <img src="images/project3.jpg" alt="Academic Project 1">
+            <div class="project-content">
+                <h2>Academic Project 1</h2>
+                <p>Transcribed multi-lingual interviews for research publications with fast delivery and accuracy.</p>
+                <div class="project-actions">
+                    <a href="#">View Details <i class="fas fa-arrow-right"></i></a>
+                    <a href="#">Visit Project</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img" src="" alt="Project Image">
+</div>
+
+<footer>
+    &copy; 2026 M.J Transcription Services Limited. All rights reserved.
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
